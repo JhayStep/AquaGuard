@@ -1,3 +1,4 @@
+[![CI](https://github.com/JhayStep/AquaGuard/actions/workflows/ci.yml/badge.svg)](https://github.com/JhayStep/AquaGuard/actions/workflows/ci.yml)
 # AquaGuard — Water Quality Monitoring & Anomaly Detection (Python)
 
 A professional, end‑to‑end Python project you can showcase on a résumé. It includes:
