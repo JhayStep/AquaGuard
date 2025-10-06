@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Jupyter
+.ipynb_checkpoints
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Docker
+docker-compose.override.yml
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# pytest cache
+.pytest_cache/
+
+# coverage
+htmlcov/
+.coverage
+
+# mypy
+.mypy_cache/
+
+# VS Code workspace
+*.code-workspace
