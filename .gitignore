@@ -58,3 +58,10 @@ htmlcov/
 
 # VS Code workspace
 *.code-workspace
+
+# Rust
+/target/
+**/target/
+
+# Ignore build products from the midterm Rust project
+/midterm_project/target/
